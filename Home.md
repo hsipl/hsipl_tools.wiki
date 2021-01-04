@@ -5,7 +5,7 @@ pip install git+https://github.com/ek2061/hsipl_tools
 
 # 變數說明
 | 變數 | 中文 | 英文 | 型態 | 說明 |
-|  ----  | ----  | ----  | ----  |----  |
+|  :----: | :----:  |:----:  | :----:  |----|
 | HIM | 高光譜影像 | Hyperspectral Image | 3D-array | [高, 寬, 波段] |
 | r | 高光譜訊號 | Hyperspectral Signal| 2D-array | [波段, 高x寬] |
 | N | 高光譜訊號數量 | Hyperspectral Signal Number | int | 高x寬 |
@@ -24,5 +24,7 @@ pip install git+https://github.com/ek2061/hsipl_tools
 | p1 | 1號光譜點 | point1 | 2D-array | [波段, 1] |
 | p2 | 2號光譜點 | point2 | 2D-array | [波段, 1] |
 | sig | 忘了 | 忘了 | int | 1,10,100等等亂試，忘記這是幹嘛的 |
+| imagecube | 就HIM啦 | X | 3D-array | 去看HIM |
+| num | 挑選波段數 | X | int | X |
 
 ## 有點懶，等我想寫再補
